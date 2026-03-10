@@ -1,0 +1,1 @@
+python -m PyQt6.uic.pyuic -x uygulama.ui -o uygulama.py
